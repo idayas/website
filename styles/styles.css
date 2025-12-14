@@ -1,0 +1,69 @@
+@import "variables.css";
+@import "reset.css";
+@import "components.css";
+
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url('../assets/FantasqueSansMono-Regular.otf');
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url('../assets/FantasqueSansMono-Bold.otf');
+  font-weight: 700;
+}
+
+body {
+  background: var(--base);
+  color: var(--primary);
+  font-family: "Fantasque Sans Mono";
+}
+
+article > * + * {
+  margin-top: 10px;
+}
+
+.article-title {
+  border-bottom: 1px solid var(--primary);
+  display: flex;
+  gap: 8px;
+  padding-bottom: 4px;
+}
+
+.article-title::before {
+  content: "> ";
+}
+
+.main-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.container--double-border {
+  border: 2px double var(--primary);
+  padding: 8px;
+}
+
+.col-span-2 {
+  grid-column: span 2;
+}
+
+.star {
+  width: 1px;
+  height: 1px;
+  left: -1px;
+  top: -1px;
+  position: absolute;
+}
+
+.star-container {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+

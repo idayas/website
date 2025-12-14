@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles/styles.css">
+  </head>
+  <body class="main-grid">
+    <aside class="container--double-border">
+      <div class="">
+        <p>Temporary Playground</p>
+      </div>
+    </aside>
+    <main class="col-span-2 container--double-border">
+      <article>
+        <h1 class="article-title">Article Title Goes Here</h1>
+        <idayas-codeblock filename="hello-bubba.html">
+          <style>
+            p {
+              color: red;
+            }
+          </style>
+          <p>Hello World</p>
+        </idayas-codeblock>
+
+        <p>Result:</p>
+        <idayas-browser>
+          <custom-styles>
+            p {
+              color: red;
+            }
+
+          </custom-styles>
+          <p>Hello World</p>
+        </idayas-browser>
+      </article>
+    </main>
+  </body>
+  <script type="module" src="scripts/main.js"></script>
+  <script src="scripts/stars.js"></script>
+</html>

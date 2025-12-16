@@ -5,3 +5,8 @@ That means no use of AI and no external libraries (CSS, JS, etc).
 
 # Special Thanks
 [Catppuccin Theme](https://catppuccin.com/)
+
+---
+
+# Todo:
+- [ ] Animations on homepage (similar to animations from Omarchy)

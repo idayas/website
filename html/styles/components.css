@@ -6,6 +6,7 @@ idayas-codeblock {
 
 idayas-codeblock .title {
   background: var(--green);
+  user-select: none;
   color: var(--crust);
   padding: 1px 4px 1px 3px;
   font-weight: bold;

@@ -1,0 +1,135 @@
+@import "variables.css";
+@import "reset.css";
+@import "components.css";
+
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url('../assets/FantasqueSansMono-Regular.otf');
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  src: url('../assets/FantasqueSansMono-Bold.otf');
+  font-weight: 700;
+}
+
+body {
+  background: var(--base);
+  color: var(--primary);
+  font-family: "Fantasque Sans Mono";
+}
+
+.relative {
+  position: relative;
+}
+
+article.artifact > * + *,
+a.project-link > * + * {
+  margin-top: 10px;
+}
+
+article.artifact {
+  max-width: 800px;
+}
+
+.article-title {
+  border-bottom: 1px solid var(--primary);
+  display: flex;
+  gap: 8px;
+  padding-bottom: 4px;
+}
+
+.article-title::before {
+  content: "> ";
+}
+
+.main-grid {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 250px 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+.image-square {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+}
+
+.sidebar-title {
+  border: 2px double var(--primary);
+  padding: 6px;
+  position: relative;
+  text-align: center;
+}
+
+.sidebar-title::before,
+.sidebar-title::after {
+  content: ' ';
+  position: absolute;
+  width: 10px;
+  height: 100%;
+  top: 0px;
+  background: var(--primary);
+}
+
+.sidebar-title::before {
+  left: -18px;
+}
+
+.sidebar-title::after {
+  right: -18px;
+}
+
+.container--double-border {
+  border: 2px double var(--primary);
+  padding: 8px;
+}
+
+.col-span-2 {
+  grid-column: span 2;
+}
+
+.row-2 {
+  grid-row: 2;
+}
+
+.star {
+  width: 1px;
+  height: 1px;
+  left: -1px;
+  top: -1px;
+  position: absolute;
+}
+
+.star-container {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+/* Projects */
+.project--title {
+  font-weight: bold;
+  color: var(--sky);
+}
+
+.project--role {
+  font-size: 14px;
+  color: var(--subtext-1);
+}
+
+.project-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
